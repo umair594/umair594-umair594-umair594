@@ -1,117 +1,123 @@
+# MUHAMMAD UMAIR
+### DATA SCIENTIST  ·  AI & MACHINE LEARNING ENTHUSIAST
 
 <div align="center">
 
-# Muhammad Umair
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Welcome+to+my+Digital+Workspace;Turning+Data+into+Intelligence;Building+AI-Powered+Solutions;Learning.+Creating.+Innovating." />
 
-### Data Scientist | AI & Machine Learning Enthusiast
+<br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Building+AI-powered+Solutions;Turning+Data+into+Insights;Learning+%7C+Building+%7C+Innovating" />
-
-<p>
-  <a href="https://linkedin.com/in/muhammad-umair-614955309/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="https://github.com/umair594">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://kaggle.com/mmumairkhattak">
-    <img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle"/>
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammad-umair-614955309/)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/umair594)
+[![Kaggle](https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/mmumairkhattak)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://junior-ds-umair-portfolio.ai.studio/)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 01 / PROFESSIONAL PROFILE
 
-Hello! I'm **Muhammad Umair**, a Computer Science student at the University of the People, from Swat, Pakistan.
+> Transforming raw data into meaningful insights and innovative technology solutions.
 
-- 🔭 Working on AI and Machine Learning projects.
-- 🌱 Learning Data Science and Software Engineering.
-- 🤖 Interested in Artificial Intelligence and Automation.
-- 📊 Passionate about Data Analytics and Visualization.
-- 🚀 Building practical solutions to real-world problems.
-- 🎯 Goal: Become a professional Data Scientist and AI Engineer.
+I'm **Muhammad Umair**, a Computer Science student at the University of the People, based in Swat, Pakistan.
 
----
+I am passionate about Data Science, Artificial Intelligence, Machine Learning, and software development.
 
-## 🛠️ Tech Stack
+My focus is on developing practical projects, exploring emerging technologies, and solving real-world problems through data-driven approaches.
 
-### Programming & Database
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-### Data Science & Machine Learning
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-
-### Tools & Platforms
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+**CURRENT FOCUS**
+- Artificial Intelligence & Machine Learning
+- Data Analytics & Business Intelligence
+- Python & SQL Development
+- Real-world AI applications
 
 ---
 
-## 🚀 Featured Projects
+## 02 / TECHNOLOGY ECOSYSTEM
 
-### 🌊 FloodGuard AI
-AI-powered flood early-warning system concept for the Swat River Basin.
+**PROGRAMMING LANGUAGES**
 
-### 💳 Loan Eligibility Prediction
-Machine Learning project for predicting loan eligibility.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-### 📊 Customer Churn Analysis
-Data analytics project to understand customer retention.
+**DATA SCIENCE & AI**
 
-### 🕸️ Web Scraping Projects
-Automated data collection and data processing using Python.
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+
+**DEVELOPMENT & ANALYTICS TOOLS**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
 ---
 
-## 📊 GitHub Statistics
+## 03 / FEATURED PROJECTS
+
+| PROJECT | DESCRIPTION |
+|:--|:--|
+| 🌊 FloodGuard AI | AI/ML early-warning system concept for flood-risk prediction in Swat |
+| 💳 Loan Eligibility Prediction | Machine Learning classification project |
+| 📊 Customer Churn Analysis | Customer analytics and predictive insights |
+| 🕸️ Web Scraping | Automated data collection and processing |
+
+---
+
+## 04 / GITHUB ANALYTICS
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=umair594&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=umair594&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umair594&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umair594&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img width="90%" src="https://streak-stats.demolab.com?user=umair594&theme=tokyonight&hide_border=true"/>
+<br/><br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=umair594&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🎓 Education
+## 05 / EDUCATION
 
-**University of the People**
+**UNIVERSITY OF THE PEOPLE**
 
-Bachelor's-level Computer Science Studies
+Bachelor's-level Computer Science Studies · In Progress
+
+Relevant areas: Operating Systems, Networking, Software Engineering, Data Structures and Information Security.
 
 ---
 
-## 🌐 Let's Connect
+## 06 / LET'S CONNECT
 
-- 💼 LinkedIn: https://linkedin.com/in/muhammad-umair-614955309/
-- 🐙 GitHub: https://github.com/umair594
-- 📊 Kaggle: https://kaggle.com/mmumairkhattak
-- 🌍 Portfolio: https://junior-ds-umair-portfolio.ai.studio/
-- 📧 Email: mmumairkhattak@gmail.com
+I'm always interested in connecting with technology professionals, collaborating on meaningful projects, and learning from the developer community.
+
+| PLATFORM | PROFILE |
+|:--|:--|
+| LinkedIn | [Connect with me](https://linkedin.com/in/muhammad-umair-614955309/) |
+| Kaggle | [Explore my work](https://kaggle.com/mmumairkhattak) |
+| GitHub | [View repositories](https://github.com/umair594) |
+| Portfolio | [Visit portfolio](https://junior-ds-umair-portfolio.ai.studio/) |
+| Email | mmumairkhattak@gmail.com |
 
 ---
 
 <div align="center">
 
-### "Learning Today. Building Tomorrow. Innovating Forever."
+### THINK. BUILD. ANALYZE. INNOVATE.
 
-<img src="https://komarev.com/ghpvc/?username=umair594&style=for-the-badge&color=blue" />
+*Building a future through data, technology and continuous learning.*
 
-**Thanks for visiting my GitHub profile! ⭐**
+<img src="https://komarev.com/ghpvc/?username=umair594&style=for-the-badge&color=0EA5E9&label=PROFILE+VISITORS" />
+
+**© Muhammad Umair | 2026**
 
 </div>
